@@ -2,7 +2,6 @@
 
 ## AURIX™ TC375 lite kit
 
-### Run/Flash
 * build: white hammer button
 * rebuild: blue hammer button
 * flashing: orange chip button
