@@ -7,8 +7,6 @@
 1. [User documentation](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/User-Documentation)
    * Building & Flashing
    * Usage
-1. Examples
-1. API Reference
 1. Troubleshooting
 1. Contributing
 1. License
