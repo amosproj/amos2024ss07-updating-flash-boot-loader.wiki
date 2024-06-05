@@ -4,12 +4,12 @@
 1. Introduction
 1. Features
 1. Getting Started
-1. Prerequisites
-1. Installation
+   * Prerequisites
+   * Installation
 1. Usage
-1. Configuration
-1. Building
-1. Flashing
+   * Configuration
+   * Building
+   * Flashing
 1. Examples
 1. API Reference
 1. Troubleshooting
