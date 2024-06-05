@@ -5,8 +5,8 @@
    * [Key Features](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/Home/_edit#key-features)
 1. [Getting Started](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/Getting-Started)
 1. [User documentation](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/User-Documentation)
-   * Build & Deploy
-   * Usage
+   * [Build & Deploy](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/User-documentation#build--deploy)
+   * [Usage](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/User-documentation#usage)
 1. Troubleshooting
 1. Contributing
 1. License
