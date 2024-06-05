@@ -1,6 +1,6 @@
 # AMOS Project: Flash Boot Loader (FBL) Development Wiki
 
-## Table of Contents 
+## **Table of Contents** 
 1. [Introduction](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki#introduction)
    * [Key Features](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/Home/_edit#key-features)
 1. Getting Started
@@ -17,7 +17,7 @@
 1. License
 1. Contact
 
-## Introduction
+## **Introduction**
 
 Welcome to the user documentation for our AMOS project, a collaborative effort undertaken by a dedicated team of students. The objective of this project is to develop a Flash Boot Loader (FBL) for an embedded device, providing a robust and efficient solution for updating application software. Our FBL ensures that the embedded device can seamlessly receive and install new software versions, enhancing its functionality and performance.
 
