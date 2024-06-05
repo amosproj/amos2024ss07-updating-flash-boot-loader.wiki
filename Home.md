@@ -4,9 +4,10 @@
 1. [Introduction](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki#introduction)
    * [Key Features](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/Home/_edit#key-features)
 1. [Getting Started](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/Getting-Started)
-1. Usage
+1. [User documentation](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/User-Documentation)
    * Building
    * Flashing
+   * Usage
 1. Examples
 1. API Reference
 1. Troubleshooting
