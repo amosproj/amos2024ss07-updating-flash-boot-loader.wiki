@@ -3,7 +3,6 @@
    * [Key Features](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/Home/_edit#key-features)
 1. [Getting Started](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/Getting-Started)
 1. Usage
-   * Configuration
    * Building
    * Flashing
 1. Examples
