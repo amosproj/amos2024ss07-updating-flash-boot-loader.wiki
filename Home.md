@@ -1,9 +1,18 @@
 # Welcome to the amos2024ss07-updating-flash-boot-loader wiki!
 
-This will function as the table of contents for the current wiki for our project.
-
--> [User Documentation](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/User-documentation)
-
--> [Design Documentation](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/Design-Documentation)
-
--> [Build & Deploy Documentation](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/Build-&-Deploy-Documentation)
+1. Table of Contents
+1. Introduction
+1. Features
+1. Getting Started
+1. Prerequisites
+1. Installation
+1. Usage
+1. Configuration
+1. Building
+1. Flashing
+1. Examples
+1. API Reference
+1. Troubleshooting
+1. Contributing
+1. License
+1. Contact
