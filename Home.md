@@ -1,4 +1,4 @@
-# Welcome to the amos2024ss07-updating-flash-boot-loader wiki!
+# AMOS Project: Flash Boot Loader (FBL) Development Wiki
 
 ## Table of Contents 
 1. Introduction
