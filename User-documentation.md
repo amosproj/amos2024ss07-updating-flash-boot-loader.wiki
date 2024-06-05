@@ -11,7 +11,7 @@ First build the project and then flash is, while the MCU is connected to the dev
 
 ## Flash GUI
 
-You can build the application by executing the .bat file "GUI_Run.bat" in the WINDOWS_GUI directory.
+You can build the application by executing the .bat file "GUI_Build.bat" in the WINDOWS_GUI directory.
 
 # Usage
 
@@ -21,7 +21,7 @@ The FBL will respond to the UDS request made by the GUI.
 
 ## Flash GUI
 
-You can build the application by executing the .bat file "GUI_Build.bat" in the WINDOWS_GUI directory.
+You can run the application by executing the .bat file "GUI_Run.bat" in the WINDOWS_GUI directory.
 
 First Click "Refresh" in the top left corner, which will list all available MCU. By clicking on the desired MCU you can now execute the following functionalities:
 * Reset: This will soft reset the MCU 
