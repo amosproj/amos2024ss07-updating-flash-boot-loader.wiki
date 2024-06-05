@@ -1,8 +1,8 @@
 # AMOS Project: Flash Boot Loader (FBL) Development Wiki
 
 ## Table of Contents 
-1. Introduction
-1. Features
+1. [Introduction](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki#introduction)
+   * Features
 1. Getting Started
    * Prerequisites
    * Installation
