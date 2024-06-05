@@ -7,7 +7,7 @@
 1. [User documentation](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/User-Documentation)
    * [Build & Deploy](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/User-documentation#build--deploy)
    * [Usage](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/User-documentation#usage)
-1. Troubleshooting
+1. [Troubleshooting](https://github.com/amosproj/amos2024ss07-updating-flash-boot-loader/wiki/Troubleshooting#troubleshooting)
 1. Contributing
 1. License
 1. Contact
