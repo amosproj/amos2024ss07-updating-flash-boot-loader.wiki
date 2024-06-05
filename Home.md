@@ -1,6 +1,6 @@
 # Welcome to the amos2024ss07-updating-flash-boot-loader wiki!
 
-1. Table of Contents
+## Table of Contents 
 1. Introduction
 1. Features
 1. Getting Started
